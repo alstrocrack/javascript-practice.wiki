@@ -1,1 +1,1 @@
-Welcome to the javascript-practice wiki!
+Javascript-practice
